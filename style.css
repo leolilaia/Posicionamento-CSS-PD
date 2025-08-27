@@ -1,0 +1,105 @@
+/* Color Theme Swatches in Hex */
+.UI/UX-1-hex { color: #2E38F2; }
+.UI/UX-2-hex { color: #3037BF; }
+.destaque { color: #32408C; }
+.backgroung { color: #B4B9D9; }
+.principal { color: #333640; }
+
+.page-wrapper {
+    width: 80%;
+    max-width: 1280px;
+    margin: auto;
+    position: relative;
+}
+
+.explanation {
+    width: 60%;
+    border-right: solid 1px #32408C;
+    padding-right: 2%;
+}
+
+#design-selection {
+    position: absolute;
+    top: 560px;
+    left: 62%;
+    padding: 1%;
+}
+
+#zen-intro {
+    height: 550px;
+}
+
+#design-archives {
+    display: none;
+}
+
+#zen-intro header {
+    background-color: #333640;
+    color: #B4B9D9;
+}
+
+#zen-intro header h1, #zen-intro header h2 {
+    display: inline-block;
+}
+
+#zen-intro header h1 {
+    margin-left: 1em;
+    margin-right: 1em;
+}
+
+aside ul {
+    list-style-type: none;
+}
+
+aside ul li {
+    margin: 1em;
+    text-align: center;
+}
+
+.main footer {
+    margin: 4%;
+}
+
+.main footer a {
+    border: solid 2px #333640;
+    padding: 0.5em;
+    display: inline-block;
+}
+
+html {
+    background: #B4B9D9; 
+    color: #333640;
+
+    font-size: 18px;
+    font-family: sans-serif;
+}
+
+p {
+    text-indent: 1em;
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+h2 {
+    font-size: 1.4rem;
+}
+h3 {
+    font-size: 1.2rem;
+}
+
+.sumary {
+    text-align: right;
+}
+
+.main p {
+    line-height: 1.5;
+}
+
+abbr {
+    font-variant: small-caps;
+}
